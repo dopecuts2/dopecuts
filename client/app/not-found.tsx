@@ -64,11 +64,11 @@ export default function NotFound() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-gray-300">
               <a 
-                href="tel:+13653233680" 
+                href="tel:+13658001014"
                 className="flex items-center space-x-2 hover:text-white transition-colors duration-200"
               >
                 <Phone className="h-4 w-4" />
-                <span>(365) 323-3680</span>
+                <span>(365) 800-1014</span>
               </a>
               <div className="hidden sm:block w-1 h-1 bg-gray-600 rounded-full"></div>
               <a 
