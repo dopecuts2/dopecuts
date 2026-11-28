@@ -56,7 +56,7 @@ interface AvailableDate {
 
 const SHOP_ADDRESS = '646 Upper James Street, Hamilton, ON L9C 2Z2';
 const SHOP_MAPS_LINK = 'https://maps.google.com/?q=646+Upper+James+Street+Hamilton+ON+L9C+2Z2';
-const SHOP_PHONE = '(365) 323-3680';
+const SHOP_PHONE = '(365) 800-1014';
 const SHOP_EMAIL = 'leeroy@dopecuts.ca';
 
 interface GuestEntry {
@@ -1806,7 +1806,7 @@ export default function BookAppointment() {
                     <div className="p-4 bg-gray-700 rounded-lg">
                       <h4 className="font-semibold text-white mb-2">Contact Info</h4>
                       <p className="text-gray-300 text-sm">📍 646 Upper James Street, Hamilton ON, L9C 2Z2</p>
-                      <p className="text-gray-300 text-sm">📞 (365) 323-3680</p>
+                      <p className="text-gray-300 text-sm">📞 (365) 800-1014</p>
                     </div>
                   </CardContent>
                 </Card>
