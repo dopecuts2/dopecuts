@@ -48,7 +48,7 @@ export function BookingCTA() {
               <div className="text-center">
                 <Phone className="h-8 w-8 mx-auto mb-4 text-gray-300" />
                 <div className="font-semibold mb-2">Phone</div>
-                <div className="text-gray-300">(365) 323-3680</div>
+                <div className="text-gray-300">(365) 800-1014</div>
               </div>
               <div className="text-center">
                 <Calendar className="h-8 w-8 mx-auto mb-4 text-gray-300" />
