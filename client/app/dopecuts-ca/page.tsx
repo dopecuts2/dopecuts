@@ -22,14 +22,8 @@ export default function DopecutsCaMovedPage() {
             shop, new website.
           </p>
 
-          <div className="bg-gray-800 border border-gray-700 rounded-lg p-8 lg:p-10 text-left mb-10">
-            <h2 className="text-2xl font-bold text-white mb-4">Visit Us</h2>
-            <p className="text-gray-300 leading-relaxed">
-              DopeCuts, inside Elite Barber
-              <br />
-              646 Upper James Street, Hamilton, ON L9C 2Z2
-            </p>
-            <p className="text-gray-300 mt-4">
+          <div className="bg-gray-800 border border-gray-700 rounded-lg p-8 lg:p-10 text-center mb-10">
+            <p className="text-gray-300">
               Call / Text: <span className="text-white font-medium">(647) 556-4991</span>
             </p>
           </div>
