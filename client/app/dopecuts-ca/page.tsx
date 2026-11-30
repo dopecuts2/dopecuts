@@ -30,7 +30,7 @@ export default function DopecutsCaMovedPage() {
               646 Upper James Street, Hamilton, ON L9C 2Z2
             </p>
             <p className="text-gray-300 mt-4">
-              Call / Text: <span className="text-white font-medium">(365) 800-1014</span>
+              Call / Text: <span className="text-white font-medium">(647) 556-4991</span>
             </p>
           </div>
 

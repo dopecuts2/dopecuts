@@ -169,7 +169,7 @@ export function Footer() {
                       </div>
                       <div>
                         <p className="font-semibold mb-2 text-lg">Call Us</p>
-                        <p className="text-lg font-medium">(365) 800-1014</p>
+                        <p className="text-lg font-medium">(647) 556-4991</p>
                         <p className="text-sm text-white/70">Available during business hours</p>
                       </div>
                     </div>

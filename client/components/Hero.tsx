@@ -156,7 +156,7 @@ export function Hero() {
                   </Link>
                 </Button>
                 <Button size="lg" className="text-lg px-8 py-6 hover-lift" asChild>
-  <a href="tel:+13658001014">
+  <a href="tel:+16475564991">
     <Phone className="mr-2 h-5 w-5" />
     Call Us
   </a>
