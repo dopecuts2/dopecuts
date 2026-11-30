@@ -5,7 +5,7 @@ import { Booking, IBooking } from '../models/booking.model';
 const MANAGE_LINK = 'https://dopecuts.online/reschedule';
 export const SHOP_ADDRESS = '646 Upper James Street, Hamilton, ON L9C 2Z2';
 export const SHOP_MAPS_LINK = 'https://maps.google.com/?q=646+Upper+James+Street+Hamilton+ON+L9C+2Z2';
-export const SHOP_PHONE = '(365) 800-1014';
+export const SHOP_PHONE = '(647) 556-4991';
 export const SHOP_EMAIL = 'leeroy@dopecuts.ca';
 export const RESTRICTED_BOOKING_MESSAGE =
   `This phone number has been restricted from booking online. ` +

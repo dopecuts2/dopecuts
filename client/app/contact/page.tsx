@@ -131,7 +131,7 @@ export default function Contact() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-300 mb-4">(365) 800-1014</p>
+                <p className="text-gray-300 mb-4">(647) 556-4991</p>
                 <p className="text-sm text-gray-400">
                   Call us to book an appointment or ask any questions
                 </p>
