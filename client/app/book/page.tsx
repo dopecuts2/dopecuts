@@ -57,7 +57,7 @@ interface AvailableDate {
 const SHOP_ADDRESS = '646 Upper James Street, Hamilton, ON L9C 2Z2';
 const SHOP_MAPS_LINK = 'https://maps.google.com/?q=646+Upper+James+Street+Hamilton+ON+L9C+2Z2';
 const SHOP_PHONE = '(647) 556-4991';
-const SHOP_EMAIL = 'leeroy@dopecuts.ca';
+const SHOP_EMAIL = 'lilfig@rocketmail.com';
 
 interface GuestEntry {
   firstName: string;
