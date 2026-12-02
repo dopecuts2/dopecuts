@@ -101,9 +101,6 @@ export default function Contact() {
                   <MapPin className="h-5 w-5" />
                   Location
                 </CardTitle>
-                <CardDescription className="text-gray-300">
-                  DopeCuts (inside Elite Barber)
-                </CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-300 mb-4">
