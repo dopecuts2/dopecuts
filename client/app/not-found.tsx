@@ -72,10 +72,10 @@ export default function NotFound() {
               </a>
               <div className="hidden sm:block w-1 h-1 bg-gray-600 rounded-full"></div>
               <a 
-                href="mailto:leeroy@dopecuts.ca" 
+                href="mailto:lilfig@rocketmail.com"
                 className="hover:text-white transition-colors duration-200"
               >
-                leeroy@dopecuts.ca
+                lilfig@rocketmail.com
               </a>
             </div>
           </div>
