@@ -18,8 +18,8 @@ export default function DopecutsCaMovedPage() {
           <p className="text-xl text-gray-300 mb-10">
             You&apos;re in the right place. DopeCuts — formerly at{' '}
             <span className="text-white font-semibold">dopecuts.ca</span> — is now online at{' '}
-            <span className="text-white font-semibold">dopecuts.online</span>. Same barber, same
-            shop, new website.
+            <span className="text-white font-semibold">dopecuts.online</span>. Same shop, new
+            website.
           </p>
 
           <div className="bg-gray-800 border border-gray-700 rounded-lg p-8 lg:p-10 text-center mb-10">
