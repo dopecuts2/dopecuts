@@ -2,7 +2,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Calendar, MapPin, Phone } from 'lucide-react';
+import { Calendar, Phone } from 'lucide-react';
 
 export function BookingCTA() {
   return (
@@ -39,12 +39,7 @@ export function BookingCTA() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-              <div className="text-center">
-                <MapPin className="h-8 w-8 mx-auto mb-4 text-gray-300" />
-                <div className="font-semibold mb-2">Location</div>
-                <div className="text-gray-300">646 Upper James Street, Hamilton ON, L9C 2Z2</div>
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               <div className="text-center">
                 <Phone className="h-8 w-8 mx-auto mb-4 text-gray-300" />
                 <div className="font-semibold mb-2">Phone</div>
