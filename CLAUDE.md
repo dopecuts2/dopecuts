@@ -20,7 +20,12 @@ approved leaving it alone (2026-11-29) since nothing of value lives there
 that isn't already in `main`. Don't force-push to "fix" this unless the
 user asks again.
 
-## Temporary contact-info changes (2026-12-02) -- user plans to revert later
+## "Temporary Change" -- contact-info edits (2026-12-02)
+
+Reference name: **Temporary Change**. When the user says "the temporary
+changes," "Temporary Change," or asks to revert the temporary changes,
+this is the section they mean -- list the items below and wait for their
+explicit go-ahead before touching anything.
 
 The user made a batch of public-facing contact-info changes and explicitly
 said these are temporary: "we are going to change them back to normal, but
