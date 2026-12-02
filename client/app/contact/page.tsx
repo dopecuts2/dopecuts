@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { Phone, Mail, Clock } from 'lucide-react';
 import { submitContactForm } from '@/lib/api/contactTicket';
 
 export default function Contact() {
@@ -95,31 +95,6 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           {/* Contact Information */}
           <div className="space-y-8">
-            <Card className="bg-gray-800 border-gray-700">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-white">
-                  <MapPin className="h-5 w-5" />
-                  Location
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-300 mb-4">
-                  646 Upper James Street<br />
-                  Hamilton ON<br />
-                  L9C 2Z2
-                </p>
-                <Button variant="outline" asChild>
-                  <a
-                    href="https://maps.google.com/?q=646+Upper+James+Street+Hamilton+ON+L9C+2Z2"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Get Directions
-                  </a>
-                </Button>
-              </CardContent>
-            </Card>
-
             <Card className="bg-gray-800 border-gray-700">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-white">
@@ -286,30 +261,6 @@ export default function Contact() {
                   </p>
                 )}
               </form>
-            </CardContent>
-          </Card>
-        </div>
-
-        {/* Map Section */}
-        <div className="mt-16">
-          <Card className="bg-gray-800 border-gray-700">
-            <CardHeader>
-              <CardTitle className="text-white">Find Us - DopeCuts (inside Elite Barber)</CardTitle>
-              <CardDescription className="text-gray-300">
-                Located in the heart of the city, easy to find and plenty of parking available.
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <div className="aspect-video w-full rounded-lg overflow-hidden bg-gray-700">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.697046113586!2d-79.88106318824609!3d43.236811079141766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa78622274e13fef1%3A0xe76daa437e63a473!2sElite%20Barber!5e0!3m2!1sen!2sca!4v1757799419684!5m2!1sen!2sca"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
-                  className="w-full h-full"
-                  style={{ border: 0 }}
-                />
-              </div>
             </CardContent>
           </Card>
         </div>

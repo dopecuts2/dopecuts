@@ -7,7 +7,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import PhoneInput from 'react-phone-number-input';
 import 'react-phone-number-input/style.css';
 import { isValidPhoneNumber, E164Number } from 'libphonenumber-js';
-import { Scissors, Calendar, X, Clock, User, Users, CreditCard, ChevronLeft, ChevronRight, Loader2, Copy, MapPin, ShieldBan, Phone, Mail } from 'lucide-react';
+import { Scissors, Calendar, X, Clock, User, Users, CreditCard, ChevronLeft, ChevronRight, Loader2, Copy, ShieldBan, Phone, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -54,8 +54,6 @@ interface AvailableDate {
   isDisabled?: boolean;
 }
 
-const SHOP_ADDRESS = '646 Upper James Street, Hamilton, ON L9C 2Z2';
-const SHOP_MAPS_LINK = 'https://maps.google.com/?q=646+Upper+James+Street+Hamilton+ON+L9C+2Z2';
 const SHOP_PHONE = '(647) 556-4991';
 const SHOP_EMAIL = 'lilfig@rocketmail.com';
 
@@ -923,30 +921,9 @@ export default function BookAppointment() {
 
               <div className="bg-gray-700 p-6 rounded-lg border border-gray-600 mb-8 text-left">
                 <p className="text-white font-medium">DopeCuts (inside Elite Barbershop)</p>
-                <div className="flex items-center gap-2 mt-1">
-                  <span className="text-gray-300 text-sm">{SHOP_ADDRESS}</span>
-                  <a
-                    href={SHOP_MAPS_LINK}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Get directions"
-                    className="text-gray-300 hover:text-white"
-                  >
-                    <MapPin className="h-4 w-4" />
-                  </a>
-                </div>
               </div>
 
               <div className="space-y-4">
-                <a href={SHOP_MAPS_LINK} target="_blank" rel="noopener noreferrer" className="block">
-                  <Button
-                    variant="outline"
-                    className="w-full border-gray-600 text-black hover:bg-gray-700 hover:text-white py-3"
-                  >
-                    <MapPin className="h-4 w-4 mr-2" />
-                    Get Directions
-                  </Button>
-                </a>
                 <Button
                   onClick={handleBookingComplete}
                   className="w-full bg-white text-black hover:bg-gray-200 py-3"
@@ -1805,7 +1782,6 @@ export default function BookAppointment() {
 
                     <div className="p-4 bg-gray-700 rounded-lg">
                       <h4 className="font-semibold text-white mb-2">Contact Info</h4>
-                      <p className="text-gray-300 text-sm">📍 646 Upper James Street, Hamilton ON, L9C 2Z2</p>
                       <p className="text-gray-300 text-sm">📞 (647) 556-4991</p>
                     </div>
                   </CardContent>

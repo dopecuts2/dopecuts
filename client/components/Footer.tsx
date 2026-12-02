@@ -3,7 +3,6 @@
 
 import Link from 'next/link';
 import {
-  MapPin,
   Phone,
   Mail,
   Instagram,
@@ -147,22 +146,6 @@ export function Footer() {
                 <div>
                   <h3 className="font-bold text-xl mb-8">Get In Touch</h3>
                   <div className="space-y-6">
-                    <div className="flex items-start space-x-4">
-                      <div className="p-3 rounded-xl bg-white/10 flex-shrink-0">
-                        <MapPin className="h-6 w-6" />
-                      </div>
-                      <div>
-                        <p className="font-semibold mb-2 text-lg">Visit Our Shop</p>
-                        <p className="leading-relaxed text-white/80">
-                          646 Upper James Street,
-                          <br />
-                          Hamilton, ON
-                          <br />
-                          L9C 2Z2
-                        </p>
-                      </div>
-                    </div>
-
                     <div className="flex items-start space-x-4">
                       <div className="p-3 rounded-xl bg-white/10 flex-shrink-0">
                         <Phone className="h-6 w-6" />
